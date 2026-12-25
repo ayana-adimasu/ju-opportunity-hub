@@ -15,6 +15,7 @@
     <!-- Shared JavaScript files -->
     <script src="js/data.js" defer></script>
     <script src="js/layout.js" defer></script>
+    <script src="js/details.js" defer></script>
   </head>
 
   <body>
@@ -34,16 +35,18 @@
       <!-- Opportunity Header -->
       <section class="details-hero">
         <div class="hero-content">
-          <span class="category-badge"> Internship </span>
+          <span class="category-badge" id="opportunity-category">
+            Internship
+          </span>
 
-          <h1>Software Engineering Internship</h1>
+          <h1 id="opportunity-title">Software Engineering Internship</h1>
 
           <p class="organization-name">
             <span class="info-icon">🏢</span>
-            Example Technology
+            <span id="opportunity-organization">Example Technology</span>
           </p>
 
-          <p class="hero-description">
+          <p class="hero-description" id="opportunity-description">
             An opportunity for aspiring software engineers to gain practical
             experience, improve their technical skills, and work on real-world
             software development projects.
@@ -58,28 +61,7 @@
           <div class="details-card">
             <h2>About This Opportunity</h2>
 
-            <p>
-              This internship provides students with an opportunity to develop
-              their software engineering skills through practical experience and
-              collaboration.
-            </p>
-
-            <p>
-              Participants will have the chance to learn about software
-              development practices, problem-solving, teamwork, and building
-              useful digital solutions.
-            </p>
-          </div>
-
-          <div class="details-card">
-            <h2>What You Will Gain</h2>
-
-            <ul class="benefits-list">
-              <li>Practical software development experience</li>
-              <li>Improved programming and problem-solving skills</li>
-              <li>Experience working with a development team</li>
-              <li>Opportunity to build your professional portfolio</li>
-            </ul>
+            <p id="about-description"></p>
           </div>
         </section>
 
@@ -91,29 +73,32 @@
             <div class="information-item">
               <span class="information-label"> 📍 Location </span>
 
-              <strong>Jimma / Remote</strong>
+              <strong id="opportunity-location">Jimma / Remote</strong>
             </div>
 
             <div class="information-item">
               <span class="information-label"> 📅 Application Deadline </span>
 
-              <strong>February 15, 2027</strong>
+              <strong id="opportunity-deadline">February 15, 2027</strong>
             </div>
 
             <div class="information-item">
               <span class="information-label"> 🏷️ Category </span>
 
-              <strong>Internship</strong>
+              <strong id="opportunity-category-sidebar">Internship</strong>
             </div>
 
             <div class="information-item">
               <span class="information-label"> ✓ Status </span>
 
-              <span class="status-badge"> Approved </span>
+              <span class="status-badge" id="opportunity-status">
+                Approved
+              </span>
             </div>
 
             <a
-              href="https://example.com/apply"
+              href="#"
+              id="apply-button"
               target="_blank"
               rel="noopener noreferrer"
               class="button apply-button"
@@ -139,6 +124,14 @@
           Make sure to review the opportunity requirements and application
           deadline before applying.
         </p>
+      </section>
+      <!-- Error message for invalid opportunity -->
+      <section id="details-error" class="empty-state" hidden>
+        <h2>Opportunity Not Found</h2>
+
+        <p>Sorry, this opportunity does not exist or may have been removed.</p>
+
+        <a href="opportunities.html" class="button"> Back to Opportunities </a>
       </section>
     </main>
 

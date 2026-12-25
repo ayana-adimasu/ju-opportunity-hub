@@ -263,3 +263,6 @@
     }
 
 }
+[hidden] {
+  display: none !important;
+}
