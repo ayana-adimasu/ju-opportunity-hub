@@ -1,23 +1,41 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Saved opportunities | JU Opportunity Hub</title>
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/data.js" defer></script>
-  <script src="js/layout.js" defer></script>
-</head>
-<body>
-  <div id="site-header"></div>
-  <main class="container page-shell">
-    <section class="empty-state">
-      <p class="eyebrow">Assigned task: BE2</p>
-      <h1>Saved opportunities</h1>
-      <p>Starter shell created. The assigned page owner should implement this page's task here.</p>
-      <a class="button button-secondary" href="index.html">Back home</a>
-    </section>
-  </main>
-  <div id="site-footer"></div>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Saved Opportunities | JU Opportunity Hub</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/saved.css" />
+
+    <script src="js/data.js" defer></script>
+    <script src="js/layout.js" defer></script>
+    <script src="js/saved.js" defer></script>
+  </head>
+
+  <body>
+    <div id="site-header"></div>
+
+    <main class="container page-shell">
+      <section class="saved-section">
+        <h1>Saved Opportunities</h1>
+
+        <p>Manage the opportunities you have saved.</p>
+
+        <div id="saved-list" class="saved-list"></div>
+
+        <section id="empty-state" class="empty-state" hidden>
+          <h2>No Saved Opportunities Yet</h2>
+          <p>You haven't saved any opportunities.</p>
+
+          <a class="button button-secondary" href="opportunities.html">
+            Explore Opportunities
+          </a>
+        </section>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+  </body>
 </html>

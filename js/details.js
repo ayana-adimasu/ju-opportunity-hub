@@ -12,10 +12,10 @@
   const errorMessage = document.getElementById("details-error");
 
   // Find the opportunity
- const opportunity =
-  id && window.JUHub
-    ? window.JUHub.getOpportunityById(id)
-    : null;
+  const opportunity =
+    id && window.JUHub
+      ? window.JUHub.getOpportunityById(id)
+      : null;
 
   // Check if the opportunity exists
   if (!opportunity) {
@@ -34,7 +34,7 @@
     opportunity.category;
 
   document.getElementById("opportunity-category-sidebar").textContent =
-  opportunity.category;
+    opportunity.category;
 
   document.getElementById("opportunity-organization").textContent =
     opportunity.organization;
@@ -42,8 +42,8 @@
   document.getElementById("opportunity-description").textContent =
     opportunity.description;
 
-    document.getElementById("about-description").textContent =
-  opportunity.description;
+  document.getElementById("about-description").textContent =
+    opportunity.description;
 
   document.getElementById("opportunity-location").textContent =
     opportunity.location;
@@ -67,6 +67,32 @@
     }
   } catch {
     applyButton.hidden = true;
+  }
+
+  // Save opportunity functionality
+  const saveButton = document.getElementById("save-button");
+
+  if (saveButton) {
+    const savedIds = window.JUHub.getSavedIds();
+
+    // Update button when the page loads
+    if (savedIds.includes(String(id))) {
+      saveButton.textContent = "Saved";
+      saveButton.disabled = true;
+    }
+
+    // Save opportunity when clicked
+    saveButton.addEventListener("click", function () {
+      const currentSavedIds = window.JUHub.getSavedIds();
+
+      if (!currentSavedIds.includes(String(id))) {
+        currentSavedIds.push(String(id));
+        window.JUHub.saveSavedIds(currentSavedIds);
+
+        saveButton.textContent = "Saved";
+        saveButton.disabled = true;
+      }
+    });
   }
 
   // Update browser tab title

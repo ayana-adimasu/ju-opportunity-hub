@@ -1,0 +1,91 @@
+.saved-section {
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+
+.saved-section > h1 {
+    margin-bottom: 10px;
+}
+
+.saved-section > p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.saved-list {
+    display: grid;
+    gap: 20px;
+}
+
+.saved-card {
+    background: white;
+    border: 1px solid #e2e8e5;
+    border-radius: 12px;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.saved-card h2 {
+    margin-bottom: 10px;
+}
+
+.saved-card p {
+    margin: 7px 0;
+    color: #777;
+}
+
+.saved-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.remove-button {
+    padding: 12px 20px;
+    border: 1px solid #c0392b;
+    border-radius: 8px;
+    background: white;
+    color: #c0392b;
+    cursor: pointer;
+}
+
+.remove-button:hover {
+    background: #c0392b;
+    color: white;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    background: white;
+    border-radius: 12px;
+}
+
+.empty-state p {
+    margin: 15px 0 25px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    .saved-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .saved-actions {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .saved-actions a,
+    .remove-button {
+        width: 100%;
+        text-align: center;
+    }
+}
