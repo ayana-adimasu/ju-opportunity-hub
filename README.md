@@ -21,7 +21,7 @@ JU Opportunity Hub is a web-based platform designed to help Jimma University stu
 2. Ayana Adimasu
 3. Abenezer Balcha
 4. Beza Getachew
-5. Keno
+5. Keno Amanuel
 6. Biruktawit Beyera
 
 ## Main Features
