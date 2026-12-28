@@ -1,0 +1,94 @@
+/* About page styles (Ayana) */
+
+.about-hero {
+  background: linear-gradient(135deg, var(--color-primary-dark), var(--color-primary));
+  padding-block: clamp(3rem, 8vw, 5rem);
+}
+
+.about-hero .eyebrow {
+  color: var(--color-accent);
+  margin: 0;
+}
+
+.about-hero h1 {
+  color: #ffffff;
+  margin: .5rem 0 1rem;
+}
+
+.about-hero-content > * {
+  max-width: 760px;
+}
+
+.about-intro {
+  color: #d9e8e1;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.about-section {
+  padding-block: clamp(1.75rem, 4vw, 3rem);
+}
+
+.about-section h2 {
+  margin: 0 0 .75rem;
+}
+
+.about-section > .container > p {
+  max-width: 760px;
+}
+
+.about-section .grid {
+  margin-top: 1rem;
+}
+
+.about-section .card h3 {
+  margin: 0 0 .4rem;
+  color: var(--color-primary);
+}
+
+.about-section .card p {
+  margin: 0;
+}
+
+.steps {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: var(--color-muted);
+}
+
+.steps li {
+  margin-bottom: .4rem;
+}
+
+.faq {
+  display: grid;
+  gap: .75rem;
+  max-width: 820px;
+}
+
+.faq details {
+  padding: 1rem 1.25rem;
+}
+
+.faq summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.faq details[open] summary {
+  color: var(--color-primary);
+  margin-bottom: .5rem;
+}
+
+.faq details p {
+  margin: 0;
+}
+
+.about-cta {
+  text-align: center;
+}
+
+.about-cta h2 {
+  margin-bottom: 1rem;
+}

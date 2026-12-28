@@ -3,21 +3,147 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn about JU Opportunity Hub and how it helps Jimma University students.">
   <title>About | JU Opportunity Hub</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/about.css">
   <script src="js/data.js" defer></script>
   <script src="js/layout.js" defer></script>
 </head>
 <body>
   <div id="site-header"></div>
-  <main class="container page-shell">
-    <section class="empty-state">
-      <p class="eyebrow">Assigned task: AY2</p>
-      <h1>About</h1>
-      <p>Starter shell created. The assigned page owner should implement this page's task here.</p>
-      <a class="button button-secondary" href="index.html">Back home</a>
+
+  <main>
+    <!-- Page heading -->
+    <section class="about-hero">
+      <div class="container about-hero-content">
+        <p class="eyebrow">About</p>
+        <h1>One place for every student opportunity</h1>
+        <p class="about-intro">
+          JU Opportunity Hub is a web-based platform that brings academic,
+          career, and professional development opportunities for Jimma
+          University students into a single, easy-to-use website.
+        </p>
+      </div>
+    </section>
+
+    <!-- Purpose -->
+    <section class="about-section">
+      <div class="container">
+        <h2>Why we built it</h2>
+        <p>
+          Many students miss internships, scholarships, training programs, and
+          competitions because the information is scattered across Telegram
+          groups, websites, social media, and university departments. JU
+          Opportunity Hub solves this by gathering these opportunities in one
+          place, so students no longer have to search many different sources.
+        </p>
+      </div>
+    </section>
+
+    <!-- Objectives -->
+    <section class="about-section">
+      <div class="container">
+        <h2>Our objectives</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Centralize information</h3>
+            <p>Bring different opportunities together in one platform.</p>
+          </article>
+          <article class="card">
+            <h3>Improve accessibility</h3>
+            <p>Make opportunities easy for every student to discover.</p>
+          </article>
+          <article class="card">
+            <h3>Support careers</h3>
+            <p>Connect students with internships, jobs, and professional training.</p>
+          </article>
+          <article class="card">
+            <h3>Promote learning</h3>
+            <p>Share scholarships, research programs, and academic competitions.</p>
+          </article>
+          <article class="card">
+            <h3>Save time</h3>
+            <p>Reduce the need to search across multiple platforms.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works for each user type -->
+    <section class="about-section">
+      <div class="container">
+        <h2>How it works</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>For students</h3>
+            <ol class="steps">
+              <li>Browse or search the opportunities list.</li>
+              <li>Filter by category, such as internships or scholarships.</li>
+              <li>Open an opportunity to read the details.</li>
+              <li>Save the ones you like and apply before the deadline.</li>
+            </ol>
+          </article>
+          <article class="card">
+            <h3>For providers</h3>
+            <ol class="steps">
+              <li>Create a provider account and log in.</li>
+              <li>Fill in the submit form with the opportunity details.</li>
+              <li>Wait for the administrator to review it.</li>
+              <li>Once approved, students can see it.</li>
+            </ol>
+          </article>
+          <article class="card">
+            <h3>For administrators</h3>
+            <ol class="steps">
+              <li>Log in with the administrator account.</li>
+              <li>Open the admin page to see pending submissions.</li>
+              <li>Approve good opportunities or reject unsuitable ones.</li>
+              <li>Keep the platform accurate and trustworthy.</li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="about-section">
+      <div class="container">
+        <h2>Frequently asked questions</h2>
+        <div class="faq">
+          <details class="card">
+            <summary>Who can use JU Opportunity Hub?</summary>
+            <p>Jimma University students can browse and save opportunities. Providers can submit opportunities, and administrators review them.</p>
+          </details>
+          <details class="card">
+            <summary>Do I need an account to browse?</summary>
+            <p>You can browse the opportunities list without an account. Saving opportunities and submitting new ones needs you to log in.</p>
+          </details>
+          <details class="card">
+            <summary>How do I save an opportunity?</summary>
+            <p>Open the opportunity's details page and press the Save button. You can find your saved items later on the Saved page.</p>
+          </details>
+          <details class="card">
+            <summary>Why is my submitted opportunity not visible yet?</summary>
+            <p>New submissions are pending until an administrator approves them. Only approved opportunities appear in the public list.</p>
+          </details>
+          <details class="card">
+            <summary>Is my data shared with other users?</summary>
+            <p>This version is a course demonstration. Information such as accounts and saved items is stored in your own browser and is not shared between users.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="about-section about-cta">
+      <div class="container">
+        <h2>Ready to find your next opportunity?</h2>
+        <a class="button" href="opportunities.html">Browse opportunities</a>
+      </div>
     </section>
   </main>
+
   <div id="site-footer"></div>
 </body>
 </html>
